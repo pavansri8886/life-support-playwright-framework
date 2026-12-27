@@ -1,0 +1,20 @@
+{
+  "name": "life-support-playwright-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright end-to-end automation framework for Open Vent Sim",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke --project=chromium",
+    "test:headed": "playwright test --headed --project=chromium",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
